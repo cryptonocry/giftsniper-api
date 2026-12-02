@@ -31,9 +31,13 @@ Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegra
 | Max | $100 | 1,200,000 | 55 |
 | Stream | $200 | 3,000,000 | 75 |
 
-Daily limits for each plan are listed before purchase: https://giftsniper.com/api?lang=en#limits. Extra units: 100,000 for $20 (Basic), $10 (Pro), $7 (Max), $5 (Stream).
+Daily limits for each plan are listed before purchase: https://giftsniper.com/api?lang=en#limits. Extra units: 50,000 for $10 (Basic), $5 (Pro), $3.50 (Max), $2.50 (Stream).
 
 ## Quick start
+
+```bash
+pip install giftsniper
+```
 
 ```bash
 curl -H "x-api-key: YOUR_KEY" "https://giftsniper.com/api/v1/floors?coll=pepe"

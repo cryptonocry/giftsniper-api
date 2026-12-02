@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "giftsniper"
+version = "1.0.2"
+description = "Python client for the GiftSniper API: Telegram NFT gifts data from Portals, MRKT, Telegram market, Fragment, Getgems"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "GiftSniper" }]
+requires-python = ">=3.8"
+keywords = ["telegram", "gifts", "nft", "ton", "api", "portals", "mrkt", "fragment", "getgems"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+]
+
+[project.optional-dependencies]
+stream = ["websockets"]
+
+[project.urls]
+Homepage = "https://giftsniper.com/api"
+Documentation = "https://giftsniper.com/api/docs?lang=en"
+Source = "https://github.com/cryptonocry/giftsniper-api"
+
+[tool.setuptools]
+py-modules = ["giftsniper"]
