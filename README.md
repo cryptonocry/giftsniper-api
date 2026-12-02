@@ -1,0 +1,92 @@
+# GiftSniper API — Telegram gifts data
+
+Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegram official market, Fragment, Getgems** and **Tonnel** (sales history; Tonnel closed on 25 Nov 2026) in one REST API, an MCP server for AI assistants and a one-file Python client.
+
+- Plans and prices: https://giftsniper.com/api?lang=en
+- Documentation (public, no payment needed to read): https://giftsniper.com/api/docs?lang=en
+- What's new: https://giftsniper.com/api/docs?lang=en#changes
+- OpenAPI spec: https://giftsniper.com/api/openapi.json
+- MCP server: `https://giftsniper.com/api/mcp` (Streamable HTTP)
+- Website: https://giftsniper.com
+
+## What the data includes
+
+- **Collections**: supply, listed, floors, sales and volume.
+- **Floors** by market, model, backdrop and symbol, plus hourly floor history of each trait.
+- **Sales history** since January 2025 (Telegram market since October 2026), per collection and per gift.
+- **Listings** on all five live markets, with listing time and last price change.
+- **Offers** for collections and traits (Portals, MRKT, Getgems).
+- **Trading**: listing search across markets with the cheapest on each, deals below the next listing, cross-market spread, floors for a whole portfolio in one request.
+- **Light analytics** (every plan): the whole market, market index, sales by day and month, top sales of the day, collection rankings with liquidity metrics, floor movers, traits with rarity, collection statistics, holders and their distribution, crafts and burns by day.
+- **Pro analytics**: price candles, each market's floor over time, volume by model and backdrop, a person's gifts by @username with their value.
+- **Webhooks** and a **WebSocket event stream**: new listings, price changes, sales and delistings.
+
+## Plans (per month, paid in TON on the site, the key is issued at once)
+
+| Plan | Price | Units | Requests per second |
+|---|---|---|---|
+| Trial (3 days) | $3 | 15,000 | 1 |
+| Basic | $15 | 60,000 | 6 |
+| Pro | $50 | 400,000 | 32 |
+| Max | $100 | 1,200,000 | 55 |
+| Stream | $200 | 3,000,000 | 75 |
+
+Daily limits for each plan are listed before purchase: https://giftsniper.com/api?lang=en#limits. Extra units: 100,000 for $20 (Basic), $10 (Pro), $7 (Max), $5 (Stream).
+
+## Quick start
+
+```bash
+curl -H "x-api-key: YOUR_KEY" "https://giftsniper.com/api/v1/floors?coll=pepe"
+```
+
+```python
+from giftsniper import GiftSniper
+
+gs = GiftSniper("YOUR_KEY")
+print(gs.floors("pepe")["floor"])
+print(gs.deals("durovscap", min_discount=15)["deals"][:3])
+print(gs.holders("pepe")["top_10_share_pct"])
+```
+
+`giftsniper.py` is one file with no required dependencies (the event stream needs `pip install websockets`). The same file is served at https://giftsniper.com/vendor/giftsniper-1.0.2.py.
+
+## MCP (Claude, ChatGPT, Cursor and other assistants)
+
+Claude Code:
+
+```bash
+claude mcp add --transport http giftsniper https://giftsniper.com/api/mcp --header "Authorization: Bearer YOUR_KEY"
+```
+
+Cursor, Claude Desktop and others:
+
+```json
+{
+  "mcpServers": {
+    "giftsniper": {
+      "url": "https://giftsniper.com/api/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}
+```
+
+Every API request except webhooks and the stream is available as a tool. Units are spent as for normal requests.
+
+## Data usage
+
+Collecting data from giftsniper.com pages with programs (scraping), including through proxies, many accounts or bypassing protection, is not allowed. Apps, bots and AI services should use this API. Credit "Data by GiftSniper" with a link is welcome but not required. Full terms: https://giftsniper.com/api/docs?lang=en#terms
+
+Support: [@giftsniper_contact](https://t.me/giftsniper_contact) in Telegram.
+
+---
+
+## По-русски
+
+API подарков Telegram (NFT-подарки, гифты) с Portals, MRKT, маркета Telegram, Fragment, Getgems и Tonnel: коллекции, флоры, история продаж, лоты, офферы, торговые запросы, аналитика, webhooks и поток событий. Сервер MCP для ИИ-помощников и клиент на Python.
+
+Тарифы и цены: https://giftsniper.com/api — документация открыта всем: https://giftsniper.com/api/docs
+
+## License
+
+The Python client (`giftsniper.py`) is MIT-licensed. The data is provided under the terms above.
