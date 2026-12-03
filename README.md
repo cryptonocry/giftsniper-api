@@ -26,6 +26,8 @@ Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegra
 | Plan | Price | Units | Requests per second |
 |---|---|---|---|
 | Trial (3 days) | $3 | 15,000 | 1 |
+| Max trial (1 day, webhooks) | $3.50 | 20,000 | 55 |
+| Stream trial (1 day, WebSocket stream and webhooks) | $7 | 30,000 | 75 |
 | Basic | $15 | 60,000 | 6 |
 | Pro | $50 | 400,000 | 32 |
 | Max | $100 | 1,200,000 | 55 |
