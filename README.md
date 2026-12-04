@@ -16,6 +16,7 @@ Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegra
 - **Sales history** since January 2025 (Telegram market since October 2026), per collection and per gift.
 - **Listings** on all five live markets, with listing time and last price change.
 - **Offers** for collections and traits (Portals, MRKT, Getgems).
+- **Market fees** (`/fees`): sale commission, gift withdrawal fee and minimum price from Portals, MRKT and the Telegram market's own settings; Getgems, Fragment and Telegram sales through a TON wallet measured from real blockchain sales, every 30 minutes.
 - **Trading**: listing search across markets with the cheapest on each, deals below the next listing, cross-market spread, floors for a whole portfolio in one request.
 - **Light analytics** (every plan): the whole market, market index, sales by day and month, top sales of the day, collection rankings with liquidity metrics, floor movers, traits with rarity, collection statistics, holders and their distribution, crafts and burns by day.
 - **Pro analytics**: price candles, each market's floor over time, volume by model and backdrop, a person's gifts by @username with their value.
@@ -89,7 +90,7 @@ Support: [@giftsniper_contact](https://t.me/giftsniper_contact) in Telegram.
 
 ## По-русски
 
-API подарков Telegram (NFT-подарки, гифты) с Portals, MRKT, маркета Telegram, Fragment, Getgems и Tonnel: коллекции, флоры, история продаж, лоты, офферы, торговые запросы, аналитика, webhooks и поток событий. Сервер MCP для ИИ-помощников и клиент на Python.
+API подарков Telegram (NFT-подарки, гифты) с Portals, MRKT, маркета Telegram, Fragment, Getgems и Tonnel: коллекции, флоры, история продаж, лоты, офферы, комиссии маркетов, торговые запросы, аналитика, webhooks и поток событий. Сервер MCP для ИИ-помощников и клиент на Python.
 
 Тарифы и цены: https://giftsniper.com/api — документация открыта всем: https://giftsniper.com/api/docs
 
