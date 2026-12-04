@@ -9,6 +9,8 @@ Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegra
 - MCP server: `https://giftsniper.com/api/mcp` (Streamable HTTP)
 - Website: https://giftsniper.com
 
+Overview with a first request, plans and FAQ: https://giftsniper.com/api/telegram-gifts-api?lang=en
+
 ## What the data includes
 
 - **Collections**: supply, listed, floors, sales and volume.
