@@ -1,6 +1,6 @@
 # GiftSniper API — Telegram gifts data
 
-Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegram official market, Fragment, Getgems** and **Tonnel** (sales history; Tonnel closed on 25 Nov 2026) in one REST API, an MCP server for AI assistants and a one-file Python client.
+Data on Telegram NFT gifts (collectible gifts) from **Portals, MRKT, the Telegram official market, Fragment, Getgems** and **Tonnel** (sales history; Tonnel closed on 25 Nov 2026), plus **on-chain** listings and sales read straight from the TON blockchain seconds after the block, in one REST API, an MCP server for AI assistants and a one-file Python client.
 
 - Plans and prices: https://giftsniper.com/api?lang=en
 - Documentation (public, no payment needed to read): https://giftsniper.com/api/docs?lang=en
@@ -92,7 +92,7 @@ Support: [@giftsniper_contact](https://t.me/giftsniper_contact) in Telegram.
 
 ## По-русски
 
-API подарков Telegram (NFT-подарки, гифты) с Portals, MRKT, маркета Telegram, Fragment, Getgems и Tonnel: коллекции, флоры, история продаж, лоты, офферы, комиссии маркетов, торговые запросы, аналитика, webhooks и поток событий. Сервер MCP для ИИ-помощников и клиент на Python.
+API подарков Telegram (NFT-подарки, гифты) с Portals, MRKT, маркета Telegram, Fragment, Getgems, Tonnel и блокчейна TON (on-chain: лоты и продажи прямо из блокчейна через секунды после блока): коллекции, флоры, история продаж, лоты, офферы, комиссии маркетов, торговые запросы, аналитика, webhooks и поток событий. Сервер MCP для ИИ-помощников и клиент на Python.
 
 Тарифы и цены: https://giftsniper.com/api — документация открыта всем: https://giftsniper.com/api/docs
 

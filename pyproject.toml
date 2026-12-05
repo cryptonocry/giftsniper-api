@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "giftsniper"
-version = "1.0.2"
-description = "Python client for the GiftSniper API: Telegram NFT gifts data from Portals, MRKT, Telegram market, Fragment, Getgems"
+version = "1.0.3"
+description = "Python client for the GiftSniper API: Telegram NFT gifts data from Portals, MRKT, Telegram market, Fragment, Getgems and the TON blockchain (on-chain)"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "GiftSniper" }]

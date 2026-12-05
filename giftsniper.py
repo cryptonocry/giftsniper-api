@@ -19,7 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-__version__ = "1.0.2"
+__version__ = "1.0.3"
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
